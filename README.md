@@ -323,8 +323,8 @@ predictive accuracy.
 
 **Maxine Garcez**
 
-Corporate Finance | FP&A | Treasury |
-Financial Risk Analytics | Data Science
+Corporate Finance  | FP&A Specialist | Treasury | Financial Modeling | Head of Finance | Financial Data Engineering 
+| Data Science & Analytics | AI for Business | AI & Financial Automation | Data-Driven
 
 MBA in Finance
 
